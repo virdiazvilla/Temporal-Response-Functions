@@ -1,0 +1,18 @@
+# Analysis pipeline for:
+# "Grassland and floodplain communities defined by temporal response
+#  functions: a frequency-domain analysis of NDVI time series"
+#
+# Tested on Python 3.11+ with the versions listed below (as upper bounds).
+# The scripts do not use recent-only APIs; older versions likely also work.
+
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+scikit-learn>=1.3
+rasterio>=1.3
+py-pcha>=0.1.3
+
+# Note on py_pcha and NumPy 2:
+#   py_pcha (last released 2016) targets NumPy 1.x and calls np.mat, which
+#   was removed in NumPy 2.0. Script 02 works around this by aliasing
+#   ``np.mat = np.asmatrix`` at import time; no user action needed.

@@ -1,0 +1,40 @@
+{
+  "title": "Analysis code and data for: Grassland and floodplain communities defined by temporal response functions: a frequency-domain analysis of NDVI time series",
+  "upload_type": "software",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "description": "Reproducible analysis pipeline (Python) and input data for a functional classification of grassland and floodplain vegetation at Ciervo de los Pantanos National Park (Argentine Pampas), from Sentinel-2 NDVI time series. Includes Gaussian mixture outlier filtering, Lomb–Scargle spectral analysis, archetypal analysis (py_pcha), and cross-spectral analysis against climatic and hydrological drivers. Code is released under MIT; data files under CC-BY-4.0 (see README).",
+  "creators": [
+    {
+      "name": "Díaz Villa, M. Virginia E.",
+      "affiliation": "IEGEBA (CONICET-UBA), Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires, Argentina",
+      "orcid": "0000-0002-5785-5419"
+    },
+    {
+      "name": "Bruzzone, Octavio",
+      "affiliation": "INIBIOMA (CONICET-Universidad Nacional del Comahue), Neuquén, Argentina",
+      "orcid": "0000-0003-2358-1963"
+    },
+    {
+      "name": "Cagnone, M. Fernanda",
+      "affiliation": "IEGEBA (CONICET-UBA), Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires, Argentina",
+      "orcid": "0009-0005-9561-7955"
+    },
+    {
+      "name": "Cristiano, Piedad M.",
+      "affiliation": "IEGEBA (CONICET-UBA), Facultad de Ciencias Exactas y Naturales, Universidad de Buenos Aires, Argentina",
+      "orcid": "0000-0003-4524-1353"
+    }
+  ],
+  "keywords": [
+    "archetypal analysis",
+    "cross-spectral analysis",
+    "floodplain vegetation",
+    "functional classification",
+    "Lomb–Scargle periodogram",
+    "Sentinel-2",
+    "vegetation–climate coupling",
+    "woody encroachment"
+  ]
+}
